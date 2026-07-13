@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wenderson Ribeiro | Crescimento inteligente para empresas que já faturam</title>
+<meta name="description" content="Ajudo empresas que já faturam a crescer de forma organizada, previsível e lucrativa — com estratégia, inteligência comercial e tecnologia aplicada. Fale agora no WhatsApp.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wenderson Ribeiro | Crescimento inteligente para empresas que já faturam">
+<meta property="og:description" content="Sua empresa não precisa trabalhar mais para crescer. Ela precisa funcionar melhor. Descubra como levar sua operação ao próximo nível.">
+<meta property="og:locale" content="pt_BR">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Wenderson Ribeiro — Crescimento Inteligente",
+  "founder": {
+    "@type": "Person",
+    "name": "Wenderson Ribeiro"
+  },
+  "description": "Consultoria em crescimento empresarial, inteligência comercial, estruturação de processos e tecnologia aplicada para empresas que já faturam.",
+  "areaServed": "BR",
+  "sameAs": []
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          bg: '#05070B',
+          surface: '#0B0F19',
+          surface2: '#0F1524',
+          line: '#1B2233',
+          primary: '#2F6BFF',
+          primaryLight: '#6E9BFF',
+          glow: '#57D6FF',
+          ink: '#EAF0FF',
+          muted: '#8B93AC',
+          faint: '#5A6178',
+        },
+        fontFamily: {
+          display: ['"Space Grotesk"', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'monospace'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #05070B;
+    background-image:
+      radial-gradient(60% 50% at 85% -5%, rgba(47,107,255,0.16) 0%, rgba(47,107,255,0) 60%),
+      radial-gradient(40% 40% at 10% 15%, rgba(87,214,255,0.08) 0%, rgba(87,214,255,0) 60%);
+  }
+  .eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    letter-spacing: 0.14em;
+  }
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+  .hero-path { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.4s cubic-bezier(.4,0,.2,1) forwards .3s; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  .hero-dot { opacity: 0; animation: fadeIn .6s ease forwards; }
+  @keyframes fadeIn { to { opacity: 1; } }
+
+  .faq-answer { max-height: 0; overflow: hidden; transition: max-height .4s ease, padding .4s ease; }
+  .faq-item.open .faq-answer { max-height: 400px; }
+  .faq-item.open .faq-chevron { transform: rotate(45deg); }
+  .faq-chevron { transition: transform .3s ease; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal, .hero-path, .hero-dot { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+  }
+
+  ::selection { background: #2F6BFF; color: #fff; }
+  .focus-ring:focus-visible { outline: 2px solid #57D6FF; outline-offset: 3px; }
+</style>
+</head>
+
+<body class="bg-bg text-ink font-body antialiased">
+
+<!-- ===================== HERO ===================== -->
+<section class="relative overflow-hidden pt-8 pb-24 md:pt-14 md:pb-36">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <div class="flex items-center justify-between mb-16 md:mb-24">
+      <span class="font-display font-semibold tracking-tight text-lg">Wenderson Ribeiro</span>
+      <span class="hidden sm:block eyebrow text-[11px] text-faint uppercase">Crescimento inteligente com IA aplicada</span>
+    </div>
+
+    <div class="grid md:grid-cols-12 gap-10 items-center">
+      <div class="md:col-span-7">
+        <p class="eyebrow text-[12px] uppercase text-glow mb-5">Para empresas que vão para o próximo nível</p>
+        <h1 class="font-display font-semibold text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] tracking-tight text-ink">
+          Cresça com inteligência.<br>Sem perder o controle.
+        </h1>
+        <p class="mt-6 text-lg text-muted max-w-lg leading-relaxed">
+          Ajudo sua empresa crescer de forma previsível, reduzindo custos e automatizando processos internos que tomam seu precioso tempo.
+        </p>
+
+        <div class="mt-9 flex flex-col sm:flex-row sm:items-center gap-4">
+          <a href="https://wa.me/558291087647?text=Ol%C3%A1%2C%20Wenderson!%20Quero%20fazer%20minha%20empresa%20crescer."
+             target="_blank" rel="noopener"
+             class="focus-ring inline-flex items-center justify-center gap-2 bg-primary hover:bg-primaryLight transition-colors text-white font-medium px-7 py-4 rounded-full text-[15px] shadow-[0_0_40px_-10px_rgba(47,107,255,0.7)]">
+            Quero fazer minha empresa crescer
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <p class="mt-3 eyebrow text-[12px] text-muted">Agende um diagnóstico gratuito de 30 minutos</p>
+
+        <p class="mt-6 text-[13px] text-faint">
+          Já aplicado em negócios como <span class="text-muted">Convem Honda Motos</span>, <span class="text-muted">Meu Preparatório</span> e <span class="text-muted">Vilaça Cursos</span>.
+        </p>
+      </div>
+
+      <div class="md:col-span-5 relative h-[280px] sm:h-[340px]" aria-hidden="true">
+        <svg viewBox="0 0 400 340" class="w-full h-full">
+          <line x1="20" y1="300" x2="380" y2="300" stroke="#1B2233" stroke-width="1"/>
+          <line x1="20" y1="20" x2="20" y2="300" stroke="#1B2233" stroke-width="1"/>
+          <path class="hero-path" d="M20,290 C 90,280 110,240 150,215 C 200,182 210,150 250,110 C 290,72 300,55 380,20"
+                fill="none" stroke="#57D6FF" stroke-width="2.5" stroke-linecap="round"/>
+          <circle class="hero-dot" style="animation-delay:1.6s" cx="150" cy="215" r="3.5" fill="#EAF0FF"/>
+          <circle class="hero-dot" style="animation-delay:2s" cx="250" cy="110" r="3.5" fill="#EAF0FF"/>
+          <circle class="hero-dot" style="animation-delay:2.4s" cx="380" cy="20" r="4.5" fill="#57D6FF"/>
+        </svg>
+        <div class="hero-dot absolute" style="animation-delay:1.8s; left:34%; top:56%;">
+          <span class="eyebrow text-[10px] text-muted bg-surface/80 border border-line px-2 py-1 rounded-full">caos</span>
+        </div>
+        <div class="hero-dot absolute" style="animation-delay:2.2s; left:56%; top:24%;">
+          <span class="eyebrow text-[10px] text-muted bg-surface/80 border border-line px-2 py-1 rounded-full">estrutura</span>
+        </div>
+        <div class="hero-dot absolute" style="animation-delay:2.6s; left:82%; top:0%;">
+          <span class="eyebrow text-[10px] text-glow bg-surface/80 border border-line px-2 py-1 rounded-full">crescimento</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SEÇÃO 2: O PROBLEMA REAL ===================== -->
+<section class="border-t border-line py-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="reveal max-w-2xl mb-14">
+      <p class="eyebrow text-[12px] uppercase text-glow mb-4">O problema real</p>
+      <h2 class="font-display font-semibold text-3xl sm:text-4xl leading-tight">
+        As empresas não deixam de crescer por falta de clientes.
+      </h2>
+      <p class="mt-4 text-muted text-[17px] leading-relaxed">Deixam de crescer porque a operação não aguenta. E isso não se resolve com mais tráfego.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-line rounded-2xl overflow-hidden">
+      <!-- item -->
+      <div class="reveal bg-surface p-7">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="mb-4 text-glow"><path d="M3 12a9 9 0 1018 0 9 9 0 00-18 0z" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <h3 class="font-display font-medium text-ink text-[15px]">Processos que dependem de correr atrás todo dia</h3>
+      </div>
+      <div class="reveal bg-surface p-7">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="mb-4 text-glow"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 4-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3 class="font-display font-medium text-ink text-[15px]">Decisões tomadas no feeling, sem dado nenhum</h3>
+      </div>
+      <div class="reveal bg-surface p-7">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="mb-4 text-glow"><path d="M12 4v16m8-8H4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <h3 class="font-display font-medium text-ink text-[15px]">Retrabalho que consome tempo, equipe e lucro</h3>
+      </div>
+      <div class="reveal bg-surface p-7">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="mb-4 text-glow"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1 3-6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <h3 class="font-display font-medium text-ink text-[15px]">Operação que trava quando o dono se ausenta</h3>
+      </div>
+      <div class="reveal bg-surface p-7">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="mb-4 text-glow"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <h3 class="font-display font-medium text-ink text-[15px]">Dinheiro desperdiçado em ações que não convertem</h3>
+      </div>
+      <div class="reveal bg-surface p-7">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="mb-4 text-glow"><path d="M3 17l6-6 4 4 8-8M21 7v6h-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3 class="font-display font-medium text-ink text-[15px]">Crescimento que aumenta o caos, não o lucro</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SEÇÃO 3: MÉTODO ===================== -->
+<section class="border-t border-line py-24 bg-surface/40">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="reveal max-w-2xl mb-16">
+      <p class="eyebrow text-[12px] uppercase text-glow mb-4">Como eu ajudo</p>
+      <h2 class="font-display font-semibold text-3xl sm:text-4xl leading-tight">Um caminho, não um pacote de ferramentas.</h2>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-8 md:gap-4 relative">
+      <div class="hidden md:block absolute top-6 left-[12%] right-[12%] h-px bg-line"></div>
+
+      <div class="reveal relative">
+        <div class="w-12 h-12 rounded-full bg-surface2 border border-line flex items-center justify-center font-display font-semibold text-glow mb-5 relative z-10">01</div>
+        <h3 class="font-display font-semibold text-lg mb-2">Diagnóstico</h3>
+        <p class="text-muted text-[15px] leading-relaxed">Entendemos onde está o gargalo real da sua operação — não onde você acha que está.</p>
+      </div>
+      <div class="reveal relative">
+        <div class="w-12 h-12 rounded-full bg-surface2 border border-line flex items-center justify-center font-display font-semibold text-glow mb-5 relative z-10">02</div>
+        <h3 class="font-display font-semibold text-lg mb-2">Estratégia</h3>
+        <p class="text-muted text-[15px] leading-relaxed">Traçamos um plano claro de prioridades, com foco no que gera resultado mais rápido.</p>
+      </div>
+      <div class="reveal relative">
+        <div class="w-12 h-12 rounded-full bg-surface2 border border-line flex items-center justify-center font-display font-semibold text-glow mb-5 relative z-10">03</div>
+        <h3 class="font-display font-semibold text-lg mb-2">Implementação</h3>
+        <p class="text-muted text-[15px] leading-relaxed">Colocamos processos, dados e tecnologia para funcionar juntos, na prática.</p>
+      </div>
+      <div class="reveal relative">
+        <div class="w-12 h-12 rounded-full bg-surface2 border border-line flex items-center justify-center font-display font-semibold text-glow mb-5 relative z-10">04</div>
+        <h3 class="font-display font-semibold text-lg mb-2">Crescimento</h3>
+        <p class="text-muted text-[15px] leading-relaxed">Sua empresa passa a crescer com previsibilidade — e você recupera o controle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SEÇÃO 4: BENEFÍCIOS ===================== -->
+<section class="border-t border-line py-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="reveal max-w-2xl mb-14">
+      <p class="eyebrow text-[12px] uppercase text-glow mb-4">O que muda de verdade</p>
+      <h2 class="font-display font-semibold text-3xl sm:text-4xl leading-tight">Resultado, não funcionalidade.</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-6">
+      <!-- checks -->
+      <div class="reveal flex items-start gap-3">
+        <svg class="mt-0.5 shrink-0 text-glow" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="text-[15px] text-ink/90">Mais lucro</span>
+      </div>
+      <div class="reveal flex items-start gap-3">
+        <svg class="mt-0.5 shrink-0 text-glow" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="text-[15px] text-ink/90">Menos desperdício</span>
+      </div>
+      <div class="reveal flex items-start gap-3">
+        <svg class="mt-0.5 shrink-0 text-glow" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="text-[15px] text-ink/90">Mais produtividade</span>
+      </div>
+      <div class="reveal flex items-start gap-3">
+        <svg class="mt-0.5 shrink-0 text-glow" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="text-[15px] text-ink/90">Decisões inteligentes</span>
+      </div>
+      <div class="reveal flex items-start gap-3">
+        <svg class="mt-0.5 shrink-0 text-glow" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="text-[15px] text-ink/90">Empresa organizada</span>
+      </div>
+      <div class="reveal flex items-start gap-3">
+        <svg class="mt-0.5 shrink-0 text-glow" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="text-[15px] text-ink/90">Ganho de tempo</span>
+      </div>
+      <div class="reveal flex items-start gap-3">
+        <svg class="mt-0.5 shrink-0 text-glow" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="text-[15px] text-ink/90">Crescimento previsível</span>
+      </div>
+      <div class="reveal flex items-start gap-3">
+        <svg class="mt-0.5 shrink-0 text-glow" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="text-[15px] text-ink/90">Escalabilidade</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SEÇÃO 5/6: PARA QUEM É / NÃO É ===================== -->
+<section class="border-t border-line py-24 bg-surface/40">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="reveal max-w-2xl mb-14">
+      <p class="eyebrow text-[12px] uppercase text-glow mb-4">Antes de conversarmos</p>
+      <h2 class="font-display font-semibold text-3xl sm:text-4xl leading-tight">Isso não é para toda empresa. E está tudo bem.</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-px bg-line rounded-2xl overflow-hidden">
+      <div class="reveal bg-surface p-8 sm:p-10">
+        <h3 class="font-display font-semibold text-lg mb-6 text-ink">É para empresas que</h3>
+        <ul class="space-y-4">
+          <li class="flex gap-3 text-[15px] text-ink/90"><span class="text-glow">✓</span> Já possuem equipe formada</li>
+          <li class="flex gap-3 text-[15px] text-ink/90"><span class="text-glow">✓</span> Já faturam e têm operação rodando</li>
+          <li class="flex gap-3 text-[15px] text-ink/90"><span class="text-glow">✓</span> Querem crescer de forma estruturada</li>
+          <li class="flex gap-3 text-[15px] text-ink/90"><span class="text-glow">✓</span> Querem organizar processos internos</li>
+          <li class="flex gap-3 text-[15px] text-ink/90"><span class="text-glow">✓</span> Desejam usar tecnologia de forma estratégica</li>
+        </ul>
+      </div>
+      <div class="reveal bg-surface p-8 sm:p-10">
+        <h3 class="font-display font-semibold text-lg mb-6 text-muted">Não é para quem</h3>
+        <ul class="space-y-4">
+          <li class="flex gap-3 text-[15px] text-muted"><span class="text-faint">✕</span> Está começando a empresa agora</li>
+          <li class="flex gap-3 text-[15px] text-muted"><span class="text-faint">✕</span> Busca apenas tráfego pago</li>
+          <li class="flex gap-3 text-[15px] text-muted"><span class="text-faint">✕</span> Procura solução milagrosa e instantânea</li>
+          <li class="flex gap-3 text-[15px] text-muted"><span class="text-faint">✕</span> Não está disposto a rever processos</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SEÇÃO 7: PORTFÓLIO / PROVA SOCIAL ===================== -->
+<section class="border-t border-line py-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="reveal max-w-2xl mb-14">
+      <p class="eyebrow text-[12px] uppercase text-glow mb-4">Onde já apliquei</p>
+      <h2 class="font-display font-semibold text-3xl sm:text-4xl leading-tight">Negócios reais. Resultados reais.</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="reveal bg-surface border border-line rounded-2xl p-8 flex flex-col">
+        <span class="eyebrow text-[11px] text-faint uppercase mb-4">Varejo automotivo</span>
+        <h3 class="font-display font-semibold text-xl mb-3">Convem Honda Motos</h3>
+        <p class="text-muted text-[15px] leading-relaxed flex-1">Reestruturação comercial completa — da organização de dados ao treinamento da equipe. Menos retrabalho, mais agilidade e novos canais de aquisição de clientes.</p>
+      </div>
+      <div class="reveal bg-surface border border-line rounded-2xl p-8 flex flex-col">
+        <span class="eyebrow text-[11px] text-faint uppercase mb-4">Educação / infoprodutos</span>
+        <h3 class="font-display font-semibold text-xl mb-3">Meu Preparatório</h3>
+        <p class="text-muted text-[15px] leading-relaxed flex-1">Estruturação do atendimento comercial e apoio em lançamentos digitais, com comunicação em escala para toda a base de alunos.</p>
+        <p class="mt-5 font-mono text-glow text-2xl font-medium">10,5x</p>
+        <p class="eyebrow text-[11px] text-faint uppercase">retorno sobre investimento em campanhas</p>
+      </div>
+      <div class="reveal bg-surface border border-line rounded-2xl p-8 flex flex-col">
+        <span class="eyebrow text-[11px] text-faint uppercase mb-4">Educação / infoprodutos</span>
+        <h3 class="font-display font-semibold text-xl mb-3">Vilaça Cursos</h3>
+        <p class="text-muted text-[15px] leading-relaxed flex-1">Reorganização do atendimento comercial e apoio em lançamentos digitais, com atendimento inteligente automatizado para escalar sem perder qualidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SEÇÃO 8: FAQ ===================== -->
+<section class="border-t border-line py-24 bg-surface/40">
+  <div class="max-w-3xl mx-auto px-6">
+    <div class="reveal mb-12">
+      <p class="eyebrow text-[12px] uppercase text-glow mb-4">Perguntas frequentes</p>
+      <h2 class="font-display font-semibold text-3xl sm:text-4xl leading-tight">Antes de você chamar no WhatsApp</h2>
+    </div>
+
+    <div class="space-y-3" id="faq-list">
+      <div class="faq-item reveal border border-line rounded-xl bg-surface">
+        <button class="focus-ring w-full flex items-center justify-between text-left px-6 py-5" aria-expanded="false">
+          <span class="font-display font-medium text-[15px] text-ink">Isso serve para minha empresa?</span>
+          <span class="faq-chevron text-glow text-xl leading-none">+</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="text-muted text-[15px] leading-relaxed pb-5">Serve para empresas que já faturam e têm equipe, mas sentem que crescer virou sinônimo de mais problemas. Se você tem operação rodando e quer ordem, dados e escala, faz sentido conversarmos.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal border border-line rounded-xl bg-surface">
+        <button class="focus-ring w-full flex items-center justify-between text-left px-6 py-5" aria-expanded="false">
+          <span class="font-display font-medium text-[15px] text-ink">Vocês fazem tudo?</span>
+          <span class="faq-chevron text-glow text-xl leading-none">+</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="text-muted text-[15px] leading-relaxed pb-5">Cuido do diagnóstico à implementação — estratégia, processos, dados e tecnologia aplicada. Você participa das decisões, mas não carrega a operação sozinho.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal border border-line rounded-xl bg-surface">
+        <button class="focus-ring w-full flex items-center justify-between text-left px-6 py-5" aria-expanded="false">
+          <span class="font-display font-medium text-[15px] text-ink">Quanto tempo leva?</span>
+          <span class="faq-chevron text-glow text-xl leading-none">+</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="text-muted text-[15px] leading-relaxed pb-5">Depende da maturidade da empresa e do escopo do projeto. No diagnóstico inicial já definimos um cronograma claro, sem enrolação.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal border border-line rounded-xl bg-surface">
+        <button class="focus-ring w-full flex items-center justify-between text-left px-6 py-5" aria-expanded="false">
+          <span class="font-display font-medium text-[15px] text-ink">Preciso trocar meu sistema?</span>
+          <span class="faq-chevron text-glow text-xl leading-none">+</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="text-muted text-[15px] leading-relaxed pb-5">Não necessariamente. Primeiro entendemos o que já existe e só sugerimos mudança quando ela realmente destrava resultado.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal border border-line rounded-xl bg-surface">
+        <button class="focus-ring w-full flex items-center justify-between text-left px-6 py-5" aria-expanded="false">
+          <span class="font-display font-medium text-[15px] text-ink">É necessário usar IA?</span>
+          <span class="faq-chevron text-glow text-xl leading-none">+</span>
+        </button>
+        <div class="faq-answer px-6">
+          <p class="text-muted text-[15px] leading-relaxed pb-5">Só quando faz sentido para o seu negócio. Tecnologia é ferramenta, não obrigação — o objetivo é resultado, não tecnologia por si só.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SEÇÃO FINAL: CTA ===================== -->
+<section class="border-t border-line py-28 relative overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(50% 60% at 50% 100%, rgba(47,107,255,0.14) 0%, rgba(47,107,255,0) 70%);"></div>
+  <div class="max-w-3xl mx-auto px-6 text-center relative">
+    <h2 class="reveal font-display font-semibold text-3xl sm:text-[2.6rem] leading-[1.15] tracking-tight">
+      Sua empresa não precisa trabalhar mais para crescer.<br class="hidden sm:block"> Ela precisa funcionar melhor.
+    </h2>
+    <div class="reveal mt-10">
+      <a href="https://wa.me/558291087647?text=Ol%C3%A1%2C%20Wenderson!%20Quero%20conversar%20sobre%20o%20crescimento%20da%20minha%20empresa."
+         target="_blank" rel="noopener"
+         class="focus-ring inline-flex items-center justify-center gap-2 bg-primary hover:bg-primaryLight transition-colors text-white font-medium px-8 py-4 rounded-full text-[15px] shadow-[0_0_40px_-10px_rgba(47,107,255,0.7)]">
+        Quero conversar
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-line py-10">
+  <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+    <span class="font-display text-sm text-muted">Wenderson Ribeiro</span>
+    <span class="eyebrow text-[11px] text-faint uppercase">Crescimento inteligente com IA aplicada</span>
+  </div>
+</footer>
+
+<!-- ===================== STICKY MOBILE CTA ===================== -->
+<div class="fixed bottom-0 inset-x-0 sm:hidden z-40 p-3 bg-bg/90 backdrop-blur border-t border-line">
+  <a href="https://wa.me/558291087647?text=Ol%C3%A1%2C%20Wenderson!%20Quero%20fazer%20minha%20empresa%20crescer."
+     target="_blank" rel="noopener"
+     class="focus-ring w-full flex items-center justify-center gap-2 bg-primary text-white font-medium py-3.5 rounded-full text-[14px]">
+    Quero fazer minha empresa crescer
+  </a>
+</div>
+
+<!-- ===================== SCRIPTS ===================== -->
+<script>
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const expanded = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('button').setAttribute('aria-expanded','false'); });
+      if (!expanded) { item.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+    });
+  });
+
+  // ---------------------------------------------------------
+  // GOOGLE TAG MANAGER / GA4 — cole o ID real quando disponível
+  // ---------------------------------------------------------
+  // <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  // <script>
+  //   window.dataLayer = window.dataLayer || [];
+  //   function gtag(){dataLayer.push(arguments);}
+  //   gtag('js', new Date());
+  //   gtag('config', 'G-XXXXXXX');
+  // </script>
+
+  // Rastreamento de clique no CTA (pronto para GTM/GA)
+  document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+    link.addEventListener('click', () => {
+      if (window.gtag) gtag('event', 'cta_click', { event_category: 'whatsapp', event_label: 'quero_crescer' });
+      if (window.dataLayer) dataLayer.push({ event: 'whatsapp_cta_click' });
+    });
+  });
+</script>
+
+</body>
+</html>
